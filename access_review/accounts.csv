@@ -1,0 +1,6 @@
+account,enabled,privileged,last_login,owner,expires
+desk01,true,false,2026-05-25,Helpdesk,
+ops02,true,true,2026-03-03,,2026-05-30
+audit03,false,true,2026-05-27,Audit,
+temp04,true,false,,Support,2026-06-01
+svc05,true,true,,Operations,

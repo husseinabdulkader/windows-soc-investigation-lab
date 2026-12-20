@@ -2,7 +2,17 @@
 
 An offline Windows authentication and privileged-group analysis project with Python detection logic, reproducible test cases, and evidence-based investigation reports.
 
-AUTH-001 correlates repeated failed network logons with a subsequent successful logon and produces JSON alerts with supporting evidence IDs. GROUP-001 reviews local Administrators additions against separate approval records. The repository includes 32 synthetic authentication records, 8 synthetic group events, 2 synthetic approvals and 36 automated tests.
+AUTH-001 correlates repeated failed network logons with a subsequent successful logon and produces JSON alerts with supporting evidence IDs. GROUP-001 reviews local Administrators additions against separate approval records. The repository includes 32 synthetic authentication records, 8 synthetic group events, 2 synthetic approvals and 50 automated tests.
+
+## Security projects
+
+| Project | What to try |
+| --- | --- |
+| [Account access review](access_review/) | Prioritize expired, dormant and privileged accounts from a synthetic directory snapshot. |
+| [Bilingual phishing prompt lab](prompt_lab/) | Compare two prompt designs and score English and Arabic classifications against a labelled fixture. |
+| [SOC triage agent](triage_agent/) | Replay a tool-using workflow, validate evidence IDs and produce a draft for analyst review. |
+
+Each project has a standalone command and sample data or replay. Run all tests with the quick start below.
 
 [CI results](https://github.com/husseinabdulkader/windows-soc-investigation-lab/actions/workflows/ci.yml) · [Detection specification](docs/detection.md) · [Investigation report](reports/authentication-investigation.md)
 

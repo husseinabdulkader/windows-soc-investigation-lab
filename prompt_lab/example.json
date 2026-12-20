@@ -1,0 +1,10 @@
+[
+  {"id":"A","label":"suspicious","signal":"password"},
+  {"id":"B","label":"routine","signal":"none"},
+  {"id":"C","label":"uncertain","signal":"context"},
+  {"id":"D","label":"routine","signal":"none"},
+  {"id":"E","label":"suspicious","signal":"code"},
+  {"id":"F","label":"routine","signal":"none"},
+  {"id":"G","label":"uncertain","signal":"context"},
+  {"id":"H","label":"routine","signal":"none"}
+]
